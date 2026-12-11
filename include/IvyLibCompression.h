@@ -1,13 +1,22 @@
 
+#ifdef __cplusplus
 extern "C" {
-    struct ComputeEntropyResult {
-        float entropy;
-        bool isError;
-        char * error;
-    };
+#endif
 
-    ComputeEntropyResult computeEntropy(char ** values);
+#include <stdbool.h>
+
+struct ComputeEntropyResult {
+    float entropy;
+    bool isError;
+    char * error;
+};
+
+struct ComputeEntropyResult computeEntropy(char ** values);
+
+#ifdef __cplusplus
 }
+#endif
+
 
 
 
